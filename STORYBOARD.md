@@ -5,7 +5,7 @@
 - **Format:** vertical 9:16
 - **Episode length:** 5 × 15 seconds = approximately 75 seconds
 - **Generator:** VidoGrid — Grok Imagine Video 1.5 FREE
-- **Settings for every clip:** 480p, 15s, Audio On, 9:16 Portrait, 0 credits
+- **Settings for every clip:** 15s, Audio On, 9:16 Portrait, 0 credits; 480p for Clips 01–02, 720p for Clips 03–05
 - **Reference order:** `@image1` Evelyn Hart, `@image2` Adrian Cross, `@image3` Eleanor Cross
 - **Continuity:** all five scenes take place on the same evening, in the same manor, with the same wardrobe. Do not change hair, faces, clothing or location identity.
 
@@ -13,9 +13,9 @@
 
 | Clip | Time | Scene | Story beat | Ending beat | Status |
 |---|---|---|---|---|---|
-| 01 | 0:00–0:15 | The Slap | Evelyn publicly confronts Adrian over her father’s house and he offers a one-year contract marriage. | Her hand hovers over the pen. | queued |
-| 02 | 0:15–0:30 | The Heir Clause | Evelyn signs the contract; the heir clause is revealed; Adrian puts a ring on her finger. | Eleanor announces the surrogate is ready. | pending |
-| 03 | 0:30–0:45 | The Lie | Evelyn discovers the surrogate plan; Eleanor claims Evelyn cannot give Adrian an heir. | Evelyn returns the ring and walks away. | pending |
+| 01 | 0:00–0:15 | The Slap | Evelyn publicly confronts Adrian over her father’s house and he offers a one-year contract marriage. | Her hand hovers over the pen. | completed |
+| 02 | 0:15–0:30 | The Heir Clause | Evelyn signs the contract; the heir clause is revealed; Adrian puts a ring on her finger. | Eleanor announces the surrogate is ready. | completed |
+| 03 | 0:30–0:45 | The Lie | Evelyn discovers the surrogate plan; Eleanor claims Evelyn cannot give Adrian an heir. | Evelyn returns the ring and walks away. | completed |
 | 04 | 0:45–1:00 | The Inheritance | Adrian reveals Eleanor forged the medical report and that Evelyn owns fifty-one percent of Cross Global. | Evelyn takes the folder and leaves to claim her name. | pending |
 | 05 | 1:00–1:15 | The Reveal | Evelyn publicly announces her controlling stake, reveals her pregnancy, and receives a call from her father. | Evelyn whispers: “My father.” Cut to black. | pending |
 
@@ -27,7 +27,7 @@
 - **10–15s:** “Marry me for one year. Sign tonight, and your mother keeps her home.” Close-up on Evelyn’s hand hovering over the pen.
 - **Camera:** wide establishing → intense two-shot → snap push on the slap → tilt down to contract → close-up on her eyes.
 - **Audio:** sharp slap, gasps, low cello pulse, no music under the final line.
-- **VidoGrid record:** account `main` · UUID `e142bc5c-fcf0-11f1-805a-3a7bfa7db669` · status `queued` · file `—` · checks `—`
+- **VidoGrid record:** account `main` · UUID `e142bc5c-fcf0-11f1-805a-3a7bfa7db669` · status `COMPLETED` · file `clips/clip_01.mp4` · checks `15.04s, H.264 + AAC stereo, 480×848, 24fps, 3.5 MB`
 
 ## Scene 02 — THE HEIR CLAUSE
 
@@ -37,7 +37,7 @@
 - **10–15s:** He slides a diamond ring onto her finger. They almost kiss. Eleanor appears in the doorway: “The surrogate is ready. The heir clause can proceed.” Evelyn freezes.
 - **Camera:** over-shoulder on the contract → slow push-in → ring close-up → whip pan to Eleanor in the doorway.
 - **Audio:** fire crackle, pen scratch, ring clink, strings cut out on Eleanor’s line.
-- **VidoGrid record:** account `main` · UUID `—` · status `pending` · file `—` · checks `—`
+- **VidoGrid record:** account `main` · UUID `1c69ceaa-fcf2-11f1-bfc9-0a123f936f14` · status `COMPLETED` · file `clips/clip_02.mp4` · checks `15.04s, H.264 + AAC stereo, 480×848, 24fps, 3.5 MB, 0 credits`
 
 ## Scene 03 — THE LIE
 
@@ -47,7 +47,7 @@
 - **10–15s:** Evelyn’s eyes fill. “You never asked me.” She pulls off the ring and presses it into Adrian’s palm. “The deal is off.” She leaves. Adrian turns to Eleanor: “What did you tell her?” Eleanor smiles.
 - **Camera:** tight two-shot → staircase reveal → ring close-up → pull back as Evelyn leaves, hold on Adrian and Eleanor.
 - **Audio:** heel clicks, ring clink, restrained strings, silence on the last look.
-- **VidoGrid record:** account `main` · UUID `—` · status `pending` · file `—` · checks `—`
+- **VidoGrid record:** account `main` · UUID `9c066880-fcf2-11f1-8b2e-2a0e70edf1c0` · status `COMPLETED` · file `clips/clip_03.mp4` · checks `15.04s, H.264 + AAC stereo, 720×1280, 24fps, 5.6 MB, 0 credits`
 
 ## Scene 04 — THE INHERITANCE
 

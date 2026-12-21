@@ -22,7 +22,7 @@ A production workspace for a repeatable vertical short-drama studio. The first p
 - VidoGrid provider: **Grok**
 - Model: **Grok Imagine Video 1.5 FREE**
 - Orientation: **9:16 Portrait**
-- Resolution: **480p**
+- Resolution: **480p for Clips 01–02; 720p for Clips 03–05**
 - Duration: **15s**
 - Audio: **On**
 - Cost: **0 credits**
