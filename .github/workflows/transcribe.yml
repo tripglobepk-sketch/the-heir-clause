@@ -1,0 +1,59 @@
+name: Transcribe clips
+
+on:
+  push:
+    paths:
+      - 'clips/clip_05.mp4'
+      - '.github/workflows/transcribe.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  transcribe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install ffmpeg and Whisper
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          python -m pip install --quiet openai-whisper
+
+      - name: Transcribe each clip
+        run: |
+          set -e
+          mkdir -p assets/qa/transcripts
+          python - <<'PY'
+          import glob
+          from pathlib import Path
+          import whisper
+
+          model = whisper.load_model("base.en")
+          for clip in sorted(glob.glob("clips/clip_*.mp4")):
+              stem = Path(clip).stem
+              result = model.transcribe(clip, fp16=False, language="en")
+              text = result.get("text", "").strip()
+              out = Path("assets/qa/transcripts") / f"{stem}.txt"
+              out.write_text(text + "\n", encoding="utf-8")
+              print(f"{stem}: {text[:500]}")
+          PY
+
+      - name: Commit transcripts
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/qa/transcripts
+          if git diff --cached --quiet; then
+            echo "Transcripts already up to date."
+          else
+            git commit -m "Add clip audio transcripts"
+            git push
+          fi

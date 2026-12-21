@@ -16,8 +16,8 @@
 | 01 | 0:00–0:15 | The Slap | Evelyn publicly confronts Adrian over her father’s house and he offers a one-year contract marriage. | Her hand hovers over the pen. | completed |
 | 02 | 0:15–0:30 | The Heir Clause | Evelyn signs the contract; the heir clause is revealed; Adrian puts a ring on her finger. | Eleanor announces the surrogate is ready. | completed |
 | 03 | 0:30–0:45 | The Lie | Evelyn discovers the surrogate plan; Eleanor claims Evelyn cannot give Adrian an heir. | Evelyn returns the ring and walks away. | completed |
-| 04 | 0:45–1:00 | The Inheritance | Adrian reveals Eleanor forged the medical report and that Evelyn owns fifty-one percent of Cross Global. | Evelyn takes the folder and leaves to claim her name. | pending |
-| 05 | 1:00–1:15 | The Reveal | Evelyn publicly announces her controlling stake, reveals her pregnancy, and receives a call from her father. | Evelyn whispers: “My father.” Cut to black. | pending |
+| 04 | 0:45–1:00 | The Inheritance | Adrian reveals Eleanor forged the medical report and that Evelyn owns fifty-one percent of Cross Global. | Evelyn takes the folder and leaves to claim her name. | completed |
+| 05 | 1:00–1:15 | The Reveal | Evelyn publicly announces her controlling stake, reveals her pregnancy, and receives a call from her father. | Evelyn whispers: “My father.” Cut to black. | completed |
 
 ## Scene 01 — THE SLAP
 
@@ -57,7 +57,7 @@
 - **10–15s:** She looks up, hurt and furious. “You kept this from me?” He says: “I was protecting you.” She closes the folder and walks past him. “Then watch me protect myself.”
 - **Camera:** slow push-in on the two-shot → insert on the trust document → close-up on Evelyn’s eyes → tracking shot as she leaves.
 - **Audio:** quiet room tone, paper rustle, low piano note, hard cut to silence.
-- **VidoGrid record:** account `main` · UUID `—` · status `pending` · file `—` · checks `—`
+- **VidoGrid record:** account `main` · UUID `a773722a-fcf3-11f1-a449-12820a5b680e` · status `COMPLETED` · file `clips/clip_04.mp4` · checks `15.04s, 720×1280, 0 credits; QA pending`
 
 ## Scene 05 — THE REVEAL
 
@@ -67,7 +67,7 @@
 - **10–15s:** He stares at the test. “You’re pregnant?” She smiles: “Six weeks.” Her phone rings. She answers. A low male voice: “Hello, princess. Did you miss me?” Her smile vanishes. Adrian: “Who is it?” Evelyn, pale: “My father.” Cut to black.
 - **Camera:** low-angle hero shot on the staircase → crowd reaction → intimate two-shot → insert on pregnancy test → slow push-in on Evelyn’s face during the call → smash cut to black.
 - **Audio:** champagne-room hush, a single high string note, phone vibration, low male voice on the line, hard stop on the final word.
-- **VidoGrid record:** account `main` · UUID `—` · status `pending` · file `—` · checks `—`
+- **VidoGrid record:** account `main` · UUID `c5e8c61a-fcf3-11f1-a82d-a629454c4e72` · status `COMPLETED` · file `clips/clip_05.mp4` · checks `15.04s, 720×1280, 0 credits; QA pending`
 
 ## Subtitle plan
 
