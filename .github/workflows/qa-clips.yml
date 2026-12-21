@@ -1,0 +1,51 @@
+name: QA clips
+
+on:
+  push:
+    paths:
+      - 'clips/clip_*.mp4'
+      - '.github/workflows/qa-clips.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  frames:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+
+      - name: Extract QA frames and probe streams
+        run: |
+          set -e
+          mkdir -p assets/qa
+          for f in clips/clip_*.mp4; do
+            base=$(basename "$f" .mp4)
+            dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
+            echo "=== $base duration=$dur ==="
+            ffprobe -v error -show_entries stream=codec_type,codec_name,width,height,r_frame_rate,channels -of default=nw=1 "$f"
+            ffmpeg -y -v error -ss 0.6 -i "$f" -frames:v 1 -q:v 2 "assets/qa/${base}_start.jpg"
+            mid=$(python3 -c "print(max(0.0, float('$dur')/2))")
+            ffmpeg -y -v error -ss "$mid" -i "$f" -frames:v 1 -q:v 2 "assets/qa/${base}_mid.jpg"
+            end=$(python3 -c "print(max(0.0, float('$dur')-0.7))")
+            ffmpeg -y -v error -ss "$end" -i "$f" -frames:v 1 -q:v 2 "assets/qa/${base}_end.jpg"
+          done
+
+      - name: Commit QA frames
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/qa
+          if git diff --cached --quiet; then
+            echo "QA frames already up to date."
+          else
+            git commit -m "Add clip QA frames"
+            git push
+          fi
