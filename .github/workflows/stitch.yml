@@ -61,7 +61,7 @@ jobs:
         run: |
           set -e
           ffmpeg -y -f concat -safe 0 -i /tmp/list.txt \
-            -vf "scale=${WIDTH}:${HEIGHT}:force_original_aspect_ratio=decrease,pad=${WIDTH}:${HEIGHT}:(ow-iw)/2:(oh-ih)/2:color=black,fps=${FPS},subtitles=subtitles/episode_01.srt:force_style='FontName=DejaVu Sans,FontSize=22,PrimaryColour=&H00FFFFFF,OutlineColour=&HCC000000,BackColour=&H99000000,BorderStyle=3,Outline=1,Shadow=0,Alignment=2,MarginV=80'" \
+            -vf "scale=${WIDTH}:${HEIGHT}:force_original_aspect_ratio=decrease,pad=${WIDTH}:${HEIGHT}:(ow-iw)/2:(oh-ih)/2:color=black,fps=${FPS},subtitles=subtitles/episode_01.srt:force_style='FontName=DejaVu Sans,FontSize=10,PrimaryColour=&H00FFFFFF,OutlineColour=&HCC000000,BackColour=&H88000000,BorderStyle=3,Outline=1,Shadow=0,Alignment=2,MarginV=18,MarginL=18,MarginR=18'" \
             -c:v libx264 -preset medium -crf 20 -pix_fmt yuv420p \
             -c:a aac -b:a 160k -ar 48000 -ac 2 \
             -movflags +faststart \
