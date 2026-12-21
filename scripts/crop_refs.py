@@ -77,7 +77,22 @@ def main():
         img = Image.open(src_path)
         box = find_card(img)
         cropped = img.crop(box)
-        card = ImageOps.fit(cropped.convert("RGB"), (720, 1280), method=Image.Resampling.LANCZOS)
+        # The Gemini screenshot includes its floating Edit/More controls at the top
+        # and the rounded card edge at the bottom. Remove those UI bands, then
+        # centre-crop to exact 9:16 before resizing.
+        top = 120
+        bottom = 60
+        inner = cropped.crop((0, top, cropped.width, cropped.height - bottom))
+        target_ratio = 9 / 16
+        if inner.width / inner.height > target_ratio:
+            new_width = int(round(inner.height * target_ratio))
+            left = (inner.width - new_width) // 2
+            inner = inner.crop((left, 0, left + new_width, inner.height))
+        else:
+            new_height = int(round(inner.width / target_ratio))
+            top_extra = (inner.height - new_height) // 2
+            inner = inner.crop((0, top_extra, inner.width, top_extra + new_height))
+        card = ImageOps.fit(inner.convert("RGB"), (720, 1280), method=Image.Resampling.LANCZOS)
         out_path = OUT / dest
         card.save(out_path, "JPEG", quality=92, optimize=True)
         print(f"{source}: source={img.size} crop={box} -> {dest} {card.size}")
