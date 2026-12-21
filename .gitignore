@@ -1,0 +1,8 @@
+# Generated media and temporary files
+*.tmp
+*.log
+.DS_Store
+
+# Keep production clips and finals tracked
+!clips/*.mp4
+!final/*.mp4
