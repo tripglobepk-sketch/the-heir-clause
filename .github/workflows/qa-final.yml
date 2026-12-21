@@ -1,4 +1,5 @@
 name: QA final episode
+# Also runs after a subtitle-style restitch.
 
 on:
   push:
