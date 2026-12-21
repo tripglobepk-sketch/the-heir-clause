@@ -13,7 +13,7 @@
 
 | Clip | Time | Scene | Story beat | Ending beat | Status |
 |---|---|---|---|---|---|
-| 01 | 0:00–0:15 | The Slap | Evelyn publicly confronts Adrian over her father’s house and he offers a one-year contract marriage. | Her hand hovers over the pen. | pending |
+| 01 | 0:00–0:15 | The Slap | Evelyn publicly confronts Adrian over her father’s house and he offers a one-year contract marriage. | Her hand hovers over the pen. | queued |
 | 02 | 0:15–0:30 | The Heir Clause | Evelyn signs the contract; the heir clause is revealed; Adrian puts a ring on her finger. | Eleanor announces the surrogate is ready. | pending |
 | 03 | 0:30–0:45 | The Lie | Evelyn discovers the surrogate plan; Eleanor claims Evelyn cannot give Adrian an heir. | Evelyn returns the ring and walks away. | pending |
 | 04 | 0:45–1:00 | The Inheritance | Adrian reveals Eleanor forged the medical report and that Evelyn owns fifty-one percent of Cross Global. | Evelyn takes the folder and leaves to claim her name. | pending |
@@ -27,7 +27,7 @@
 - **10–15s:** “Marry me for one year. Sign tonight, and your mother keeps her home.” Close-up on Evelyn’s hand hovering over the pen.
 - **Camera:** wide establishing → intense two-shot → snap push on the slap → tilt down to contract → close-up on her eyes.
 - **Audio:** sharp slap, gasps, low cello pulse, no music under the final line.
-- **VidoGrid record:** account `main` · UUID `—` · status `pending` · file `—` · checks `—`
+- **VidoGrid record:** account `main` · UUID `e142bc5c-fcf0-11f1-805a-3a7bfa7db669` · status `queued` · file `—` · checks `—`
 
 ## Scene 02 — THE HEIR CLAUSE
 
