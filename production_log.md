@@ -35,8 +35,15 @@
 
 - Workflow: `.github/workflows/stitch.yml`
 - Final file: `final/episode_01.mp4`
-- Expected duration: about 75 seconds
-- Expected streams: H.264 video + AAC audio
-- Expected resolution: 720×1280, 30fps
-- Subtitle burn-in: yes
-- Verification: pending
+- Verified duration: **75.249333 seconds**
+- Verified size: **23,140,220 bytes**
+- Verified streams: **H.264 High video + AAC LC stereo 48kHz audio**
+- Verified resolution: **720×1280, 30fps**
+- Subtitle burn-in: **yes — DejaVu Sans, bottom safe area**
+- Clip order: **01 → 02 → 03 → 04 → 05**
+- Character continuity: **checked across the final verification frames**
+- Audio continuity: **checked with Whisper transcripts for all five clips**
+- Caption check: **checked in `assets/qa/final_*.jpg`**
+- Final artifact: **`final-video` (artifact ID 17407013078)**
+- Final status: **DELIVERED**
+- Episode 1 complete. Production stops here until Episode 2 is requested.

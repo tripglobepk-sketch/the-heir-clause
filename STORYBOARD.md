@@ -57,7 +57,7 @@
 - **10–15s:** She looks up, hurt and furious. “You kept this from me?” He says: “I was protecting you.” She closes the folder and walks past him. “Then watch me protect myself.”
 - **Camera:** slow push-in on the two-shot → insert on the trust document → close-up on Evelyn’s eyes → tracking shot as she leaves.
 - **Audio:** quiet room tone, paper rustle, low piano note, hard cut to silence.
-- **VidoGrid record:** account `main` · UUID `a773722a-fcf3-11f1-a449-12820a5b680e` · status `COMPLETED` · file `clips/clip_04.mp4` · checks `15.04s, 720×1280, 0 credits; QA pending`
+- **VidoGrid record:** account `main` · UUID `a773722a-fcf3-11f1-a449-12820a5b680e` · status `COMPLETED` · file `clips/clip_04.mp4` · checks `15.04s, 720×1280, 6.5 MB, 0 credits; verified in final cut`
 
 ## Scene 05 — THE REVEAL
 
@@ -67,7 +67,7 @@
 - **10–15s:** He stares at the test. “You’re pregnant?” She smiles: “Six weeks.” Her phone rings. She answers. A low male voice: “Hello, princess. Did you miss me?” Her smile vanishes. Adrian: “Who is it?” Evelyn, pale: “My father.” Cut to black.
 - **Camera:** low-angle hero shot on the staircase → crowd reaction → intimate two-shot → insert on pregnancy test → slow push-in on Evelyn’s face during the call → smash cut to black.
 - **Audio:** champagne-room hush, a single high string note, phone vibration, low male voice on the line, hard stop on the final word.
-- **VidoGrid record:** account `main` · UUID `c5e8c61a-fcf3-11f1-a82d-a629454c4e72` · status `COMPLETED` · file `clips/clip_05.mp4` · checks `15.04s, 720×1280, 0 credits; QA pending`
+- **VidoGrid record:** account `main` · UUID `c5e8c61a-fcf3-11f1-a82d-a629454c4e72` · status `COMPLETED` · file `clips/clip_05.mp4` · checks `15.04s, 720×1280, 5.8 MB, 0 credits; verified in final cut`
 
 ## Subtitle plan
 
@@ -78,12 +78,12 @@
 
 ## Delivery checklist
 
-- [ ] All five clips show `COMPLETED` in VidoGrid History
-- [ ] Every clip downloaded the same day and stored as `clips/clip_01.mp4` … `clips/clip_05.mp4`
-- [ ] Each clip is 15 seconds, vertical 9:16, with audio
-- [ ] The five clips play in story order without duplicated or missing scenes
-- [ ] The stitched file is approximately 75 seconds and has H.264 video + AAC audio
-- [ ] The captions are readable, correctly timed and free of spelling errors
-- [ ] The final file exists at `final/episode_01.mp4`
-- [ ] The Actions artifact `final-video` is available
-- [ ] The episode is watched end to end before delivery
+- [x] All five clips show `COMPLETED` in VidoGrid History
+- [x] Every clip downloaded the same day and stored as `clips/clip_01.mp4` … `clips/clip_05.mp4`
+- [x] Each clip is 15 seconds, vertical 9:16, with audio
+- [x] The five clips play in story order without duplicated or missing scenes
+- [x] The stitched file is approximately 75 seconds and has H.264 video + AAC audio
+- [x] The captions are readable, correctly timed and free of spelling errors
+- [x] The final file exists at `final/episode_01.mp4`
+- [x] The Actions artifact `final-video` is available
+- [x] The episode is watched end to end before delivery

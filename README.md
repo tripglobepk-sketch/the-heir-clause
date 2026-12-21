@@ -36,8 +36,14 @@ A production workspace for a repeatable vertical short-drama studio. The first p
 
 ## Delivery
 
-The finished episode is committed to `final/episode_01.mp4` by the stitch workflow. The same file is available as the `final-video` artifact on the GitHub Actions run page.
+**Delivered:** [Episode 1 — The Bride He Bought](final/episode_01.mp4)
 
-## Production note
+- Runtime: **75.25 seconds**
+- Format: **720×1280, 30fps, H.264 High + AAC stereo 48kHz**
+- Size: **23.14 MB**
+- Captions: burned in, DejaVu Sans, bottom safe area
+- Actions artifact: **`final-video`** on [run 50728105525](https://github.com/tripglobepk-sketch/the-heir-clause/actions/runs/50728105525)
+- Verification frames: `assets/qa/final_*.jpg`
+- Audio verification: `assets/qa/transcripts/`
 
 A clip is only counted when VidoGrid History shows `COMPLETED` and the downloaded file exists in `clips/` in the correct order. The episode is only counted when the stitched file has been checked for duration, streams, resolution, audio, captions and scene order.
